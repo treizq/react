@@ -1,4 +1,4 @@
 function PrimeJsxTagsClosing() {
-  return ;
+  return <></>;
 }
 export default PrimeJsxTagsClosing;
