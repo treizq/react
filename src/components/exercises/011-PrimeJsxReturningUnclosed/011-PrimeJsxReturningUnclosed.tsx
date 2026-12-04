@@ -1,4 +1,4 @@
 function PrimeJsxReturningUnclosed() {
-  return return <input />;
+  return <input />;
 }
 export default PrimeJsxReturningUnclosed;
