@@ -1,4 +1,4 @@
 function PrimeJsxTagsClosing() {
-  return <div>022. PrimeJsxTagsClosing</div>;
+  return ;
 }
 export default PrimeJsxTagsClosing;
